@@ -1,5 +1,6 @@
 .env
 target/
+!frontend/iot-frontend/src/target/
 node_modules/
 dist/
 dist-edge/
